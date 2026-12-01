@@ -78,8 +78,8 @@ export const DEFAULTS = {
     headline_highlight: "& Close Deals",
     headline_suffix: "For Real Estate Teams.",
     subheadline:
-      "I build AI lead qualification bots, WhatsApp property-inquiry automation, and CRM follow-up systems that turn cold real estate leads into booked viewings — around the clock.",
-    cta_primary: "Book a Consultation",
+      "A buyer messages your agency at midnight — and books with whoever replies first. I build n8n AI systems that answer, qualify and follow up with every lead on WhatsApp in under a minute, day or night, so the first reply is always yours.",
+    cta_primary: "Ask What We Can Automate",
     cta_secondary: "See How It Works",
   } as HomeContent,
   services: {
@@ -124,8 +124,8 @@ export const DEFAULTS = {
     ],
   } as ServicesContent,
   philosophy: {
-    heading: "How I Work With Real Estate Teams",
-    body: "Real estate runs on speed — the agent who replies first usually wins the deal. I build AI systems that respond to every property inquiry in seconds, qualify the buyer or seller, and only surface serious leads to your team. Start with one workflow, prove the ROI in weeks, then scale it across your whole pipeline. Every system is designed and built by me in n8n, wired into the WhatsApp, CRM and calendar tools your team already uses.",
+    heading: "How Many Leads Went Cold This Week?",
+    body: "Picture the last inquiry that landed after office hours \u2014 a buyer on WhatsApp, asking about a listing, while you were at dinner or already asleep. By morning, he had booked his viewing with the agency that replied first.\n\nDeals rarely die in one big moment. They die in the reply that came two hours late. The follow-up everyone meant to send. The lead that went quiet while the day got busy.\n\nThat is the gap I close. I build AI systems in n8n that answer every inquiry in seconds, qualify the buyer, and keep following up \u2014 so your team closes deals instead of chasing them.\n\nWondering what this could look like in your agency? Just ask \u2014 it is a conversation, not a sales call.",
     stat1_value: "24/7",
     stat1_label: "Lead Response",
     stat2_value: "<60s",
@@ -137,9 +137,9 @@ export const DEFAULTS = {
     items: [] as TestimonialItem[],
   } as SignalContent,
   contact: {
-    heading: "Ready to Automate Your Real Estate Pipeline?",
+    heading: "Not Sure What Can Be Automated? Just Ask.",
     subheading:
-      "Let's put an AI agent on every lead, inquiry and follow-up in your business.",
+      "Message me on WhatsApp or send an email — ask anything about your leads, your follow-ups, or the inquiries that arrive at night. No forms, no pitch, no obligation. Just a friendly chat and honest answers.",
     email: "ammarsidaiexpert@gmail.com",
     phone: "+92 314 7666278",
     github_url: "https://github.com/aiexpertz",
