@@ -44,7 +44,7 @@ export function Nav() {
             href="#contact"
             className="hidden sm:inline-block px-5 py-2 border border-accent/30 text-accent text-xs font-bold uppercase tracking-widest hover:bg-accent hover:text-black transition-all"
           >
-            Hire Me
+            Let's Talk
           </a>
           <button
             type="button"
@@ -107,7 +107,7 @@ export function Nav() {
                   onClick={() => setOpen(false)}
                   className="mt-8 px-5 py-3 bg-accent text-black text-xs font-bold uppercase tracking-widest text-center"
                 >
-                  Hire Me
+                  Let's Talk
                 </a>
               </div>
             </motion.aside>
