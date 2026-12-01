@@ -66,7 +66,7 @@ export function Contact() {
           </div>
           <div className="min-w-0">
             <p className="text-[10px] font-mono uppercase tracking-widest text-muted-foreground">
-              Phone
+              WhatsApp
             </p>
             <p className="text-sm font-semibold text-white truncate group-hover:text-accent transition-colors">
               {c.phone}
